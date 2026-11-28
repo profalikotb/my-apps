@@ -13,6 +13,7 @@ window.APPS = [
   { id: "paperupdate", group: "research", en: "Neurosurgery Paper Update", ar: "تحديث الأبحاث", url: "https://neurosurgerypaperupdate.vercel.app", icon: "📰", color: "#4338ca" },
   { id: "paperupdate-eads", group: "research", en: "Paper Update (EADS)", ar: "تحديث الأبحاث (EADS)", url: "https://neurosurgerypaperupdate-eads.vercel.app", icon: "🗞️", color: "#6d28d9" },
   { id: "academy", group: "research", en: "Neurosurgery AI Academy", ar: "أكاديمية جراحة المخ", url: "https://frontend-gules-delta-31.vercel.app", icon: "🎓", color: "#7c3aed" },
+  { id: "neurocalc", group: "research", en: "NeuroCalc — Neurosurgical Scores", ar: "NeuroCalc — مقاييس جراحة المخ", url: "https://prof-alikotb-neurocalc.vercel.app", icon: "🧮", color: "#0b3b4a" },
   { id: "rephrase", group: "research", en: "Smart Rephrase", ar: "إعادة الصياغة الذكية", url: "https://smartrephrase.vercel.app", icon: "✍️", color: "#047857" },
 
   // ── Personal ──
