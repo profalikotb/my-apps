@@ -6,6 +6,7 @@ window.APPS = [
   { id: "appointments", group: "clinic", en: "Clinic Appointments", ar: "مواعيد العيادة", url: "https://clinic-appointments-five.vercel.app", icon: "⏰", color: "#2563eb" },
   { id: "address", group: "clinic", en: "Clinic Addresses", ar: "عناوين العيادات", url: "https://clinic-adress.vercel.app", icon: "📍", color: "#b91c1c" },
   { id: "dralikotb", group: "clinic", en: "Dr Ali Kotb — Booking", ar: "أ.د. على قطب — الحجز", url: "https://dralikotb.vercel.app", icon: "🩺", color: "#0e7490" },
+  { id: "rounds", group: "clinic", en: "Clinical Examination & Rounds", ar: "الفحص السريري والمرور", url: "https://dralikotb-clinical-rounds.vercel.app", icon: "📋", color: "#1f448a" },
 
   // ── Research & teaching ──
   { id: "neuroscholar", group: "research", en: "NeuroScholar AI", ar: "نيوروسكولار", url: "https://neuroscholar-ai-psi.vercel.app", icon: "🧠", color: "#1f4e79" },
@@ -14,6 +15,8 @@ window.APPS = [
   { id: "paperupdate-eads", group: "research", en: "Paper Update (EADS)", ar: "تحديث الأبحاث (EADS)", url: "https://neurosurgerypaperupdate-eads.vercel.app", icon: "🗞️", color: "#6d28d9" },
   { id: "academy", group: "research", en: "Neurosurgery AI Academy", ar: "أكاديمية جراحة المخ", url: "https://frontend-gules-delta-31.vercel.app", icon: "🎓", color: "#7c3aed" },
   { id: "neurocalc", group: "research", en: "NeuroCalc — Neurosurgical Scores", ar: "NeuroCalc — مقاييس جراحة المخ", url: "https://prof-alikotb-neurocalc.vercel.app", icon: "🧮", color: "#0b3b4a" },
+  { id: "topicreview", group: "research", en: "Neurosurgery Topic Review", ar: "مراجعة موضوعات جراحة المخ", url: "https://neuro-topic-review.vercel.app", icon: "📚", color: "#1e40af" },
+  { id: "manuscript", group: "research", en: "Manuscript Reviewer", ar: "مراجعة الأبحاث العلمية", url: "https://manuscript-reviewer-theta.vercel.app", icon: "📝", color: "#9a3412" },
   { id: "rephrase", group: "research", en: "Smart Rephrase", ar: "إعادة الصياغة الذكية", url: "https://smartrephrase.vercel.app", icon: "✍️", color: "#047857" },
 
   // ── Personal ──
@@ -21,6 +24,8 @@ window.APPS = [
   { id: "quran", group: "personal", en: "My Quran Revival", ar: "عهدي مع القرآن", url: "https://quranrevival.vercel.app", icon: "📖", color: "#166534" },
   { id: "radio", group: "personal", en: "Smart Radio", ar: "الراديو الذكي", url: "https://smartradio.vercel.app", icon: "📻", color: "#c2410c" },
   { id: "family", group: "personal", en: "Smart Family Tree", ar: "شجرة العائلة الذكية", url: "https://makefamilytree.vercel.app", icon: "🌳", color: "#3f6212" },
+  { id: "commandcenter", group: "personal", en: "AI Command Center", ar: "مركز القيادة الذكي", url: "https://profalikotb-command-center.vercel.app", icon: "🧭", color: "#1e3a8a" },
+  { id: "mawarith", group: "personal", en: "Islamic Inheritance Calculator", ar: "حساب المواريث الشرعية", url: "https://mawarith-alikotb.vercel.app", icon: "⚖️", color: "#854d0e" },
 
   // ── Websites ──
   { id: "profile", group: "web", en: "Prof Ali Kotb — Links", ar: "روابط أ.د. على قطب", url: "https://profalikotb.vercel.app", icon: "🔗", color: "#334155" },
