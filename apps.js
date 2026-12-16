@@ -7,6 +7,7 @@ window.APPS = [
   { id: "address", group: "clinic", en: "Clinic Addresses", ar: "عناوين العيادات", url: "https://clinic-adress.vercel.app", icon: "📍", color: "#b91c1c" },
   { id: "dralikotb", group: "clinic", en: "Dr Ali Kotb — Booking", ar: "أ.د. على قطب — الحجز", url: "https://dralikotb.vercel.app", icon: "🩺", color: "#0e7490" },
   { id: "rounds", group: "clinic", en: "Clinical Examination & Rounds", ar: "الفحص السريري والمرور", url: "https://dralikotb-clinical-rounds.vercel.app", icon: "📋", color: "#1f448a" },
+  { id: "drugs", group: "clinic", en: "Egyptian Drug Index (private)", ar: "دليل الأدوية المصرية (خاص)", url: "https://egyptian-drug-index-private.vercel.app", icon: "💊", color: "#0369a1" },
 
   // ── Research & teaching ──
   { id: "neuroscholar", group: "research", en: "NeuroScholar AI", ar: "نيوروسكولار", url: "https://neuroscholar-ai-psi.vercel.app", icon: "🧠", color: "#1f4e79" },
